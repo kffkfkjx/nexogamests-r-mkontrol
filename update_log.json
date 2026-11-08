@@ -1,12 +1,11 @@
 {
-  "version": "2.8.6",
-  "releaseDate": "2026-10-28",
+  "version": "2.8.9",
+  "releaseDate": "2026-11-07",
   "changelog": [
-    "Topluluk profillerinde gizli, yok, son gün ve süresi dolmuş lisans durumları ayrıştırıldı; rozet tutarsızlıkları giderildi.",
-    "Yerel Steam kayıtlarından toplam oynama süresini okuma ve profile saat bazlı eşitleme desteği eklendi.",
-    "Kütüphanede kayıtlı süresi bulunmayan oyunlardaki yanıltıcı 0dk gösterimi düzeltildi.",
-    "Profil geçişlerinde eski verilerin ekranda kalması ve geç API yanıtlarının çakışması önlendi.",
-    "Profil XP kazanım açıklamaları canlı sistem formülüyle (+50 oyun, +10 indirme, hesap kıdemi) eşitlendi.",
-    "İstemci paketleri ve web kurulum dosyası Authenticode & DigiCert RFC 3161 ile imzalandı."
+    "E-posta doğrulama ve güvenli e-posta değiştirme akışı entegre edildi.",
+    "Web paneli ve istemci şifre güncelleme güvenliği optimize edildi.",
+    "NexoGameST altayapısı güncellendi; Steam lisans ve oturum kararlılığı artırıldı.",
+    "Oyun başarımları (achievements) ve dinamik şema senkronizasyonu güncellendi.",
+    "İstemci performans ve genel güvenlik optimizasyonları uygulandı."
   ]
 }
