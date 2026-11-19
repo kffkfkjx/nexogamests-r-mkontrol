@@ -1,11 +1,11 @@
 {
-  "version": "2.8.9",
-  "releaseDate": "2026-11-07",
+  "version": "3.0.0",
+  "releaseDate": "2026-11-19",
   "changelog": [
-    "E-posta doğrulama ve güvenli e-posta değiştirme akışı entegre edildi.",
-    "Web paneli ve istemci şifre güncelleme güvenliği optimize edildi.",
-    "NexoGameST altayapısı güncellendi; Steam lisans ve oturum kararlılığı artırıldı.",
-    "Oyun başarımları (achievements) ve dinamik şema senkronizasyonu güncellendi.",
-    "İstemci performans ve genel güvenlik optimizasyonları uygulandı."
+    "Steam'i andıran sade, akıcı ve yüksek çözünürlüklü yeni arayüz varsayılan olarak eklendi.",
+    "Gerçek zamanlı hız/ilerleme gösterimi, sorunsuz iptal ve bozuk dosyaları otomatik onarma ile indirme altyapısı yenilendi.",
+    "Doğrudan kurulum, mağazadan kaldırılan oyunları yükleme, güvenli toplu/DLC kaldırma desteği eklendi ve 'Lisans yok' hatası giderildi.",
+    "Başarım aktifleştirme ve istenilen oyuna saat kasma özellikleri eklendi; oynama süresi ve Steam onarma kararlılığı artırıldı.",
+    "Hesap güvenliği güçlendirildi, performans iyileştirmeleri yapıldı ve zorunlu v3 güncelleme kontrolü devreye alındı."
   ]
 }
