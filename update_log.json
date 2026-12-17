@@ -1,11 +1,14 @@
 {
-  "version": "3.0.0",
-  "releaseDate": "2026-11-19",
+  "version": "3.5.1",
+  "releaseDate": "2026-12-16",
   "changelog": [
-    "Steam'i andıran sade, akıcı ve yüksek çözünürlüklü yeni arayüz varsayılan olarak eklendi.",
-    "Gerçek zamanlı hız/ilerleme gösterimi, sorunsuz iptal ve bozuk dosyaları otomatik onarma ile indirme altyapısı yenilendi.",
-    "Doğrudan kurulum, mağazadan kaldırılan oyunları yükleme, güvenli toplu/DLC kaldırma desteği eklendi ve 'Lisans yok' hatası giderildi.",
-    "Başarım aktifleştirme ve istenilen oyuna saat kasma özellikleri eklendi; oynama süresi ve Steam onarma kararlılığı artırıldı.",
-    "Hesap güvenliği güçlendirildi, performans iyileştirmeleri yapıldı ve zorunlu v3 güncelleme kontrolü devreye alındı."
+    "Uygulamanın altyapısı yenilendi ; daha güncel ve güvenli bir temel üzerinde çalışıyor.",
+    "Güncelleme sırasında sorun çıkarsa uygulama önceki sürüme otomatik olarak geri dönüyor.",
+    "Oyun indirirken bağlantı koptuğunda bozuk arşiv oluşabilmesi düzeltildi.",
+    "Okunmamış özel mesaj sayısı artık anında güncelleniyor.",
+    "Destek için log dışa aktarma eklendi: Yardım menüsü veya Ayarlar > Hakkında.",
+    "Taşınabilir sürümde otomatik başlatma ve görev çubuğu adı/ikonu düzeltildi.",
+    "Uyumluluk onarımı artık geçerli lisans istiyor; saat kasma, lisans sona erdiğinde duruyor.",
+    "Uygulama, hesap ve sunucu tarafında kapsamlı güvenlik iyileştirmeleri yapıldı."
   ]
 }
